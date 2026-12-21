@@ -1,0 +1,27 @@
+{
+  "username": "rayanaaajs",
+  "name": "Rayana",
+  "role": "Web developer who builds clean and interactive apps.",
+  "location": "Malang, Indonesia",
+  "accent": "#2878D0",
+  "photo": "profile/photo.jpg",
+  "about": [
+    { "message": "Building my animated GitHub profile README today", "date": "2026-12-21" },
+    { "message": "Exploring full stack web development this week", "date": "2026-12-14" },
+    { "message": "Shipped a new personal project last month", "date": "2026-11-21" },
+    { "message": "Started coding in 2024", "date": "2024-01-01" }
+  ],
+  "stack": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Tailwind CSS", "Git", "GitHub", "Figma", "VS Code"],
+  "projects": [
+    { "name": "project-one", "url": "https://github.com/rayanaaajs/project-one", "description": "A short description of my first project", "language": "JavaScript", "tags": ["Web", "Frontend"] },
+    { "name": "project-two", "url": "https://github.com/rayanaaajs/project-two", "description": "A short description of my second project", "language": "TypeScript", "tags": ["Fullstack", "App"] },
+    { "name": "project-three", "url": "https://github.com/rayanaaajs/project-three", "description": "A short description of my third project", "language": "JavaScript", "tags": ["UI", "Responsive"] },
+    { "name": "project-four", "url": "https://github.com/rayanaaajs/project-four", "description": "A short description of my fourth project", "language": "HTML", "tags": ["CSS", "Portfolio"] }
+  ],
+  "links": [
+    { "name": "Instagram", "url": "https://instagram.com/rayanaaajs", "icon": "siInstagram" },
+    { "name": "GitHub", "url": "https://github.com/rayanaaajs", "icon": "siGithub" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/rayanaaajs", "icon": "siLinkedin" },
+    { "name": "Email", "url": "mailto:rayana@example.com", "icon": "siGmail" }
+  ]
+}
